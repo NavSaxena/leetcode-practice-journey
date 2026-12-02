@@ -20,6 +20,7 @@ Solutions are automatically organized by difficulty:
 | ------- |
 | [0001-two-sum](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0004-median-of-two-sorted-arrays) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0217-contains-duplicate) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -110,6 +111,7 @@ Solutions are automatically organized by difficulty:
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0004-median-of-two-sorted-arrays) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 ## Divide and Conquer
 |  |
 | ------- |
