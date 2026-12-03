@@ -59,6 +59,7 @@ Solutions are automatically organized by difficulty:
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0389-find-the-difference) |
@@ -72,6 +73,7 @@ Solutions are automatically organized by difficulty:
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0020-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2390-removing-stars-from-a-string](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/2390-removing-stars-from-a-string) |
 ## Greedy
@@ -81,6 +83,7 @@ Solutions are automatically organized by difficulty:
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0020-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/NavSaxena/leetcode-practice-journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Math
 |  |
